@@ -1,0 +1,29 @@
+# Secrets and local configuration
+.env
+*.env
+!*.env.example
+local.settings.json
+*.pfx
+*.pem
+*.key
+.last_deployment_name
+
+# Artifacts and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+target/
+.databricks/
+.ipynb_checkpoints/
+.pytest_cache/
+.claude/
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
